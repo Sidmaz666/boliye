@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "boliye",
+    "name": "Boliye",
     "slug": "boliye",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,22 +8,63 @@
     "scheme": "boliye",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "description": "Boliye is a modern audio transcription app that lets you record, upload, and manage high‑quality transcripts on your device.",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#E6F4FE",
+      "dark": {
+        "backgroundColor": "#000000"
+      }
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.boliye.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Boliye needs access to your microphone to record audio for transcription.",
+        "NSCameraUsageDescription": "Boliye may need access to your camera for future features.",
+        "NSPhotoLibraryUsageDescription": "Boliye may need access to your photo library for future features.",
+        "UIBackgroundModes": []
+      },
+      "associatedDomains": [],
+      "config": {
+        "usesNonExemptEncryption": false
+      }
     },
     "android": {
+      "package": "com.boliye.app",
+      "versionCode": 1,
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ],
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro",
+      "name": "Boliye",
+      "shortName": "Boliye",
+      "lang": "en",
+      "scope": "/",
+      "themeColor": "#E6F4FE",
+      "backgroundColor": "#E6F4FE",
+      "display": "standalone",
+      "orientation": "portrait",
+      "startUrl": "/",
+      "description": "Boliye is a modern audio transcription app that lets you record, upload, and manage high‑quality transcripts on your device."
     },
     "plugins": [
       "expo-router",
@@ -33,16 +74,28 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
+          "backgroundColor": "#E6F4FE",
           "dark": {
             "backgroundColor": "#000000"
           }
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Allow $(PRODUCT_NAME) to access your microphone for audio recording."
         }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "452d7ebb-3c62-4668-9e48-1ac5d079fed8"
+      }
+    },
+    "owner": "sidmaz666"
   }
 }
