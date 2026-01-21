@@ -365,10 +365,6 @@ Check build status and download builds at: https://expo.dev/accounts/[your-accou
 - `@expo/vector-icons`: Icon library
 - `react-native-reanimated`: Animations
 
-## License
-
-This project is private and proprietary.
-
 ## Support
 
 For issues or questions, please check the Expo documentation or contact the development team.
